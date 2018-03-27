@@ -1,3 +1,10 @@
+# Theme development with `theme-kit`
+
+In the folder `website/theme-kit` run
+```shell
+gulp watch
+```
+
 # Running the Scalatra application
 
 In the folder `zooapp`:
